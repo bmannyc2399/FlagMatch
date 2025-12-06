@@ -1,0 +1,5 @@
+{
+  "name": "FlagMatch - Country Flag Quiz",
+  "description": "A fun and interactive quiz game to test your knowledge of world flags. Features multiple difficulty levels, a timed mode for an extra challenge, and a learning mode to browse and discover flags and facts about different countries.",
+  "requestFramePermissions": []
+}
